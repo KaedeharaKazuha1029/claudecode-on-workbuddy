@@ -1,0 +1,15 @@
+# ---- Secrets & local backups (CONTAINS REAL claude.json / settings with tokens) ----
+backups/
+
+# ---- Local runtime artifacts ----
+*.log
+converter.log
+
+# ---- Local-only guide with real paths (keep out of public repo) ----
+本机使用指南.md
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
